@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0415mployees\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D8AA796-FB6D-D196-2AD6-6F89E7473E46}|Empoyees.API\\Empoyees.API.csproj|d:\\\u0435mployees\\empoyees.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D8AA796-FB6D-D196-2AD6-6F89E7473E46}|Empoyees.API\\Empoyees.API.csproj|solutionrelative:empoyees.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D8AA796-FB6D-D196-2AD6-6F89E7473E46}|Empoyees.API\\Empoyees.API.csproj|d:\\\u0435mployees\\empoyees.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D8AA796-FB6D-D196-2AD6-6F89E7473E46}|Empoyees.API\\Empoyees.API.csproj|solutionrelative:empoyees.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D8AA796-FB6D-D196-2AD6-6F89E7473E46}|Empoyees.API\\Empoyees.API.csproj|d:\\\u0435mployees\\empoyees.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D8AA796-FB6D-D196-2AD6-6F89E7473E46}|Empoyees.API\\Empoyees.API.csproj|solutionrelative:empoyees.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C940DAD-551C-75B2-AB23-1EC396981D09}|Employees.Infrastructure\\Employees.Infrastructure.csproj|d:\\\u0435mployees\\employees.infrastructure\\parsers\\csvemployeefileparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C940DAD-551C-75B2-AB23-1EC396981D09}|Employees.Infrastructure\\Employees.Infrastructure.csproj|solutionrelative:employees.infrastructure\\parsers\\csvemployeefileparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|d:\\\u0435mployees\\empoyees.application\\handlers\\getlongestworkingpairhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|solutionrelative:empoyees.application\\handlers\\getlongestworkingpairhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|d:\\\u0435mployees\\empoyees.application\\queries\\getlongestworkingpairquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|solutionrelative:empoyees.application\\queries\\getlongestworkingpairquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|d:\\\u0435mployees\\empoyees.application\\dtos\\employeepairresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|solutionrelative:empoyees.application\\dtos\\employeepairresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|d:\\\u0435mployees\\empoyees.application\\dtos\\projectoverlapdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|solutionrelative:empoyees.application\\dtos\\projectoverlapdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|d:\\\u0435mployees\\empoyees.application\\interfaces\\iemployeefileparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB8A27B7-5E78-2D3B-D84E-7D211889270B}|Empoyees.Application\\Empoyees.Application.csproj|solutionrelative:empoyees.application\\interfaces\\iemployeefileparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B865692-DEA8-095D-4DC9-3243B8FBC56D}|Employees.Domain\\Employees.Domain.csproj|d:\\\u0435mployees\\employees.domain\\entities\\employeeproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B865692-DEA8-095D-4DC9-3243B8FBC56D}|Employees.Domain\\Employees.Domain.csproj|solutionrelative:employees.domain\\entities\\employeeproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAP8UAAAAAAAAAAAAwBIVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-04T16:47:44.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Empoyees.API\\appsettings.json",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.API\\appsettings.json",
+              "RelativeToolTip": "Empoyees.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T16:30:50.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.API\\Program.cs",
+              "RelativeDocumentMoniker": "Empoyees.API\\Program.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.API\\Program.cs",
+              "RelativeToolTip": "Empoyees.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:54:59.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Empoyees.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Empoyees.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:52:31.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CsvEmployeeFileParser.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Employees.Infrastructure\\Parsers\\CsvEmployeeFileParser.cs",
+              "RelativeDocumentMoniker": "Employees.Infrastructure\\Parsers\\CsvEmployeeFileParser.cs",
+              "ToolTip": "D:\\\u0415mployees\\Employees.Infrastructure\\Parsers\\CsvEmployeeFileParser.cs",
+              "RelativeToolTip": "Employees.Infrastructure\\Parsers\\CsvEmployeeFileParser.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:40:23.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetLongestWorkingPairHandler.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.Application\\Handlers\\GetLongestWorkingPairHandler.cs",
+              "RelativeDocumentMoniker": "Empoyees.Application\\Handlers\\GetLongestWorkingPairHandler.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.Application\\Handlers\\GetLongestWorkingPairHandler.cs",
+              "RelativeToolTip": "Empoyees.Application\\Handlers\\GetLongestWorkingPairHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:37:27.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetLongestWorkingPairQuery.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.Application\\Queries\\GetLongestWorkingPairQuery.cs",
+              "RelativeDocumentMoniker": "Empoyees.Application\\Queries\\GetLongestWorkingPairQuery.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.Application\\Queries\\GetLongestWorkingPairQuery.cs",
+              "RelativeToolTip": "Empoyees.Application\\Queries\\GetLongestWorkingPairQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:35:45.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeePairResultDto.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.Application\\DTOs\\EmployeePairResultDto.cs",
+              "RelativeDocumentMoniker": "Empoyees.Application\\DTOs\\EmployeePairResultDto.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.Application\\DTOs\\EmployeePairResultDto.cs",
+              "RelativeToolTip": "Empoyees.Application\\DTOs\\EmployeePairResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:34:02.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectOverlapDto.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.Application\\DTOs\\ProjectOverlapDto.cs",
+              "RelativeDocumentMoniker": "Empoyees.Application\\DTOs\\ProjectOverlapDto.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.Application\\DTOs\\ProjectOverlapDto.cs",
+              "RelativeToolTip": "Empoyees.Application\\DTOs\\ProjectOverlapDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:33:15.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmployeeFileParser.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Empoyees.Application\\Interfaces\\IEmployeeFileParser.cs",
+              "RelativeDocumentMoniker": "Empoyees.Application\\Interfaces\\IEmployeeFileParser.cs",
+              "ToolTip": "D:\\\u0415mployees\\Empoyees.Application\\Interfaces\\IEmployeeFileParser.cs",
+              "RelativeToolTip": "Empoyees.Application\\Interfaces\\IEmployeeFileParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:29:57.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeProject.cs",
+              "DocumentMoniker": "D:\\\u0415mployees\\Employees.Domain\\Entities\\EmployeeProject.cs",
+              "RelativeDocumentMoniker": "Employees.Domain\\Entities\\EmployeeProject.cs",
+              "ToolTip": "D:\\\u0415mployees\\Employees.Domain\\Entities\\EmployeeProject.cs",
+              "RelativeToolTip": "Employees.Domain\\Entities\\EmployeeProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:25:53.987Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

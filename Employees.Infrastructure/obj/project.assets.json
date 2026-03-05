@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Employees.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Employees.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Employees.Domain.dll": {}
+        }
+      },
+      "Empoyees.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Employees.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Empoyees.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Empoyees.Application.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Employees.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Employees.Domain/Employees.Domain.csproj",
+      "msbuildProject": "../Employees.Domain/Employees.Domain.csproj"
+    },
+    "Empoyees.Application/1.0.0": {
+      "type": "project",
+      "path": "../Empoyees.Application/Empoyees.Application.csproj",
+      "msbuildProject": "../Empoyees.Application/Empoyees.Application.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "Employees.Domain >= 1.0.0",
+      "Empoyees.Application >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\User\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\flashkaCopy\\Еmployees\\Employees.Infrastructure\\Employees.Infrastructure.csproj",
+      "projectName": "Employees.Infrastructure",
+      "projectPath": "D:\\flashkaCopy\\Еmployees\\Employees.Infrastructure\\Employees.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+      "outputPath": "D:\\flashkaCopy\\Еmployees\\Employees.Infrastructure\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\flashkaCopy\\Еmployees\\Employees.Domain\\Employees.Domain.csproj": {
+              "projectPath": "D:\\flashkaCopy\\Еmployees\\Employees.Domain\\Employees.Domain.csproj"
+            },
+            "D:\\flashkaCopy\\Еmployees\\Empoyees.Application\\Empoyees.Application.csproj": {
+              "projectPath": "D:\\flashkaCopy\\Еmployees\\Empoyees.Application\\Empoyees.Application.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
